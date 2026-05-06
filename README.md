@@ -1,16 +1,18 @@
-## Hi there 👋
+<img src="https://github.com/jmzager0110/image-store/blob/main/github-header-image%20(1).png">
+Hey! 
+I'm Jess(ica) Zager, coming at you from VML Kansas City, representing Automation of Quality.
 
-<!--
-**jz-vmlaqkc/jz-vmlaqkc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Adding some pizzazz to your profile isn't difficult, & offers a little practice in Github. 
+Seriously, they did make it [easy](https://docs.github.com/en/get-started/start-your-journey/setting-up-your-profile#adding-a-profile-readme).
 
-Here are some ideas to get you started:
+Try it out for yourself!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<hr>
+
+<blockquote>
+  While you're at it, how about this?
+</blockquote>
+
+<img src="https://media.giphy.com/media/3oKIPsgVPHyPPG5p3a/giphy.gif">
+
+You can see a really [simple link tree](https://jz-vmlaqkc.github.io/aq-baseball-cards/) with quick linke to what I can help with easiest. But do check out that [repo](https://github.com/jz-vmlaqkc/aq-baseball-cards) & build your own!
